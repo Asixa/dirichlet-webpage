@@ -83,6 +83,17 @@ a:hover { text-decoration-thickness: 2px; }
 .affiliation, .venue { font-family: var(--font-ui); margin: 0.4em 0 0; }
 .affiliation { font-size: 1.05rem; color: var(--muted); }
 .venue { font-size: 1.3rem; font-weight: 400; color: var(--ink); margin-top: 0.75em; }
+.award {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 12px 0 0; padding: 6px 16px 6px 12px;
+  border: 1px solid #e3c770; border-radius: 999px;
+  background: #fdf6dc; color: #7a5a00;
+  font-family: var(--font-ui); font-weight: 700; font-size: 1rem; letter-spacing: 0.02em;
+}
+.award svg {
+  width: 18px; height: 18px;
+  fill: none; stroke: #b8860b; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
 
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 26px 0 0; }
 .pill {
